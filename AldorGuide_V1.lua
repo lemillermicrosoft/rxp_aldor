@@ -31,6 +31,7 @@ step
 step
     >>Return to Shattrath Lower City and speak with Sha'nir
     .goto Shattrath City,64.4,15.6
+    .target Sha'nir
     .accept 10017
     .turnin 10017
     >>Repeat Strained Supplies until Neutral
@@ -45,6 +46,7 @@ step
 step
     >>Accept initial Marks of Kil'jaeden quest from Adyen
     .goto Shattrath City,30.8,34.6
+    .target Adyen the Lightwarden
     .accept 10325
 
 step
@@ -67,6 +69,7 @@ step
 step
     >>Turn in Marks of Kil'jaeden to Adyen
     .goto Shattrath City,30.8,34.6
+    .target Adyen the Lightwarden
     .turnin 10325
     .accept 10326
     .turnin 10326
@@ -77,11 +80,13 @@ step
     >>At Friendly, start the Netherstorm chain from Vindicator Aeus
     .goto Shattrath City,30.8,34.6
     >>Requires Friendly with the Aldor and level 67
+    .target Vindicator Aeus
     .accept 11038
 
 step
     >>Fly to Area 52 and continue chain with Exarch Orelis
     .goto Netherstorm,32.0,64.0
+    .target Exarch Orelis
     .turnin 11038
     .accept 10241
 
@@ -89,6 +94,7 @@ step
     >>Complete Distraction at Manaforge B'naar
     .goto Netherstorm,22.6,60.2
     .goto Netherstorm,32.0,64.0
+    .target Exarch Orelis
     .turnin 10241
     .accept 10313
 
@@ -96,6 +102,7 @@ step
     >>Complete Measuring Warp Energies
     .goto Netherstorm,22.6,60.2
     .goto Netherstorm,32.0,64.0
+    .target Exarch Orelis
     .turnin 10313
     .accept 10246
 
@@ -135,6 +142,7 @@ step
 step
     >>Return to Area 52 after Attack on Manaforge Coruu is complete
     .goto Netherstorm,32.0,64.0
+    .target Exarch Orelis
     .turnin 10246
     .accept 10328
 
@@ -150,6 +158,7 @@ step
 step
     >>Return to Area 52 only after Sunfury Briefings are finished
     .goto Netherstorm,32.0,64.0
+    .target Exarch Orelis
     .turnin 10328
     .accept 10431
 
@@ -161,6 +170,7 @@ step
 step
     >>Turn in Outside Assistance at Kaylaan (north Netherstorm)
     .goto Netherstorm,34.8,38.2
+    .target Kaylaan
     .turnin 10431
     .accept 10380
 
@@ -168,18 +178,21 @@ step
     .isOnQuest 10321
     >>Optional: Turn in Shutting Down Manaforge Coruu at Anchorite Karja
     .goto Netherstorm,32.0,64.2
+    .target Anchorite Karja
 
 step
     .isOnQuest 10322
     >>Optional: Continue shutdown chain at Manaforge Duro, then return to Anchorite Karja
     .goto Netherstorm,59.0,66.8
     .goto Netherstorm,32.0,64.2
+    .target Anchorite Karja
 
 step
     .isOnQuest 10323
     >>Optional: Complete shutdown at Manaforge Ara, then return to Anchorite Karja
     .goto Netherstorm,26.2,39.2
     .goto Netherstorm,32.0,64.2
+    .target Anchorite Karja
 
 step
     >>Complete A Dark Pact objectives at Manaforge Ara
@@ -192,24 +205,28 @@ step
 step
     >>Return to Kaylaan for A Dark Pact turn-in
     .goto Netherstorm,34.8,38.2
+    .target Kaylaan
     .turnin 10380
     .accept 10381
 
 step
     >>Complete Aldor No More and return to Exarch Orelis
     .goto Netherstorm,32.0,64.0
+    .target Exarch Orelis
     .turnin 10381
     .accept 10407
 
 step
     >>Turn in Socrethar's Shadow to Anchorite Karja in Area 52
     .goto Netherstorm,32.0,64.2
+    .target Anchorite Karja
     .turnin 10407
     .accept 10410
 
 step
     >>Return to Ishanah in Shattrath for Ishanah's Help
     .goto Shattrath City,24.2,29.8
+    .target Ishanah
     .turnin 10410
     .accept 10409
 
@@ -221,6 +238,7 @@ step
 step
     >>Return to Ishanah in Shattrath and turn in Deathblow to the Legion
     .goto Shattrath City,24.2,29.8
+    .target Ishanah
     .turnin 10409
 
 step
@@ -233,11 +251,13 @@ step
 step
     >>At Honored, switch to Marks of Sargeras and Fel Armaments
     .goto Shattrath City,30.8,34.6
+    .target Adyen the Lightwarden
     .accept 10653
 
 step
     >>Pick up Fel Armaments from Ishanah
     .goto Shattrath City,24.2,29.8
+    .target Ishanah
     .accept 10421
 
 step
@@ -267,6 +287,7 @@ step
 step
     >>Turn in Marks of Sargeras at Adyen
     .goto Shattrath City,30.8,34.6
+    .target Adyen the Lightwarden
     .turnin 10653
     .accept 10654
     .turnin 10654
@@ -275,6 +296,7 @@ step
 step
     >>Shortcut: turn in Marks of Sargeras at Harbinger Saronen in SMV
     .goto Shadowmoon Valley,62.4,28.6
+    .target Harbinger Saronen
     .turnin 10653
     .accept 10654
     .turnin 10654
@@ -283,22 +305,27 @@ step
 step
     >>Turn in Fel Armaments at Ishanah
     .goto Shattrath City,24.2,29.8
+    .target Ishanah
     .turnin 10421
     .accept 10421
 
 step
     >>Start Shadowmoon Aldor chain from Exarch Onaala (level 68)
     .goto Shadowmoon Valley,61.2,29.2
+    .target Exarch Onaala
     .accept 10587
 
 step
     >>Complete Karabor Training Grounds
     .goto Shadowmoon Valley,58.0,43.6
     .goto Shadowmoon Valley,61.2,29.2
+    .target Exarch Onaala
     .turnin 10587
     .goto Shadowmoon Valley,27.4,43.0
+    .target Altruis the Sufferer
     .accept 10650
     .goto Shadowmoon Valley,61.2,29.2
+    .target Exarch Onaala
     .turnin 10650
     .accept 10651
 
@@ -306,6 +333,7 @@ step
     >>Kill Varedis (group recommended)
     .goto Shadowmoon Valley,58.0,43.6
     .goto Shadowmoon Valley,61.2,29.2
+    .target Exarch Onaala
     .turnin 10651
     .mob Varedis
 
