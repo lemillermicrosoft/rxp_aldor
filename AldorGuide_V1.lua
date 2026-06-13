@@ -183,7 +183,13 @@ step
     .goto Netherstorm,32.0,64.2
 
 step
-    >>Complete A Dark Pact
+    >>Complete A Dark Pact objectives at Manaforge Ara
+    .goto Netherstorm,26.2,39.2
+    .mob +Gan'arg Warp-Tinker
+    .mob +Mo'arg Warp-Master
+
+step
+    >>Return to Kaylaan for A Dark Pact turn-in
     .goto Netherstorm,34.8,38.2
     .turnin 10380
     .accept 10381
