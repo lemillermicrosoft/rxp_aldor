@@ -25,6 +25,8 @@ step
     .goto Terokkar Forest,62.8,60.0
     >>Kill Dreadfang Lurkers and Dreadfang Widows
     +Farm Dreadfang Venom Sac x8 per turn-in set
+    .mob +Dreadfang Lurker
+    .mob +Dreadfang Widow
 
 step
     >>Return to Shattrath Lower City and speak with Sha'nir
@@ -51,11 +53,18 @@ step
     >>Farm Cabal mobs in Bone Wastes for Marks of Kil'jaeden
     .goto Terokkar Forest,50.6,58.2
     +Primary mobs: Cabal Skeletons, Cultists, Warlocks, Shadowcallers
+    .mob +Cabal Skeleton
+    .mob +Cabal Cultist
+    .mob +Cabal Warlock
+    .mob +Cabal Shadowcaller
 
 step
     >>Alternative farm in Nagrand
     .goto Nagrand,77.8,56.4
     +Kill Kil'sorrow mobs for additional Marks of Kil'jaeden
+    .mob +Kil'sorrow Agent
+    .mob +Kil'sorrow Spellbinder
+    .mob +Kil'sorrow Deathsworn
 
 step
     >>Turn in Marks of Kil'jaeden to Adyen
@@ -81,14 +90,14 @@ step
 step
     >>Complete Distraction at Manaforge B'naar
     .goto Netherstorm,22.6,60.2
-    .goto Netherstorm,32.2,67.6
+    .goto Netherstorm,32.0,64.0
     .turnin 10241
     .accept 10313
 
 step
     >>Complete Measuring Warp Energies
     .goto Netherstorm,22.6,60.2
-    .goto Netherstorm,32.2,67.6
+    .goto Netherstorm,32.0,64.0
     .turnin 10313
     .accept 10246
 
@@ -102,35 +111,41 @@ step
     >>Complete Attack on Manaforge Coruu
     .goto Netherstorm,47.6,54.8
     >>If you also have Shutting Down Manaforge Coruu (10321), complete it before leaving Coruu
+    .mob +Sunfury Researcher
+    .mob +Sunfury Bowman
+    .mob +Sunfury Geologist
 
 step
     >>Return to Area 52 after finishing Coruu objectives
-    .goto Netherstorm,32.2,67.6
+    .goto Netherstorm,32.0,64.0
     .turnin 10246
     .accept 10328
 
 step
     >>Complete Sunfury Briefings
     .goto Netherstorm,47.6,54.8
-    .goto Netherstorm,32.2,67.6
+    .goto Netherstorm,32.0,64.0
     .turnin 10328
     .accept 10431
+    .mob +Sunfury Researcher
+    .mob +Sunfury Bowman
+    .mob +Sunfury Geologist
 
 step
     >>Complete Outside Assistance
-    .goto Netherstorm,32.2,67.6
+    .goto Netherstorm,32.0,64.0
     .turnin 10431
     .accept 10380
 
 step
     >>Complete A Dark Pact
-    .goto Netherstorm,32.2,67.6
+    .goto Netherstorm,32.0,64.0
     .turnin 10380
     .accept 10381
 
 step
     >>Complete Aldor No More
-    .goto Netherstorm,32.2,67.6
+    .goto Netherstorm,32.0,64.0
     .turnin 10381
 
 step
@@ -146,6 +161,7 @@ step
     >>Kill Socrethar at Socrethar's Seat (group recommended)
     .goto Netherstorm,20.4,62.8
     .turnin 10409
+    .mob Socrethar
 
 step
     >>Finish grind to Honored with Marks of Kil'jaeden if needed
@@ -168,16 +184,25 @@ step
     >>Farm Legion Hold in Shadowmoon Valley
     .goto Shadowmoon Valley,22.0,33.0
     +Farm Mark of Sargeras and Fel Armament drops
+    .mob +Shadow Council Warlock
+    .mob +Felguard
+    .mob +Wrathguard
 
 step
     >>Alternative farm at Deathforge
     .goto Shadowmoon Valley,55.4,34.8
     +Farm Mark of Sargeras and Fel Armament drops
+    .mob +Shadow Council Warlock
+    .mob +Shadow Council Summoner
+    .mob +Wrathguard
 
 step
     >>Alternative farm in Netherstorm demon camps
     .goto Netherstorm,40.0,50.0
     +Farm Mark of Sargeras and Fel Armament drops
+    .mob +Void Traveler
+    .mob +Gan'arg Engineer
+    .mob +Wrathbringer
 
 step
     >>Turn in Marks of Sargeras at Adyen
@@ -220,6 +245,7 @@ step
     .goto Shadowmoon Valley,58.0,43.6
     .goto Shadowmoon Valley,61.2,29.2
     .turnin 10651
+    .mob Varedis
 
 step
     >>Continue Marks of Sargeras and Fel Armaments until Revered
