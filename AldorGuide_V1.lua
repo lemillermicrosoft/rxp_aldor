@@ -122,17 +122,25 @@ step
     .accept 10328
 
 step
-    >>Complete Sunfury Briefings
+    >>Complete Sunfury Briefings at Coruu
     .goto Netherstorm,47.6,54.8
-    .goto Netherstorm,32.0,64.0
-    .turnin 10328
-    .accept 10431
+    >>If you have Shutting Down Manaforge Coruu (10321), finish it here before leaving
     .mob +Sunfury Researcher
     .mob +Sunfury Bowman
     .mob +Sunfury Geologist
 
 step
-    >>Complete Outside Assistance
+    >>Return to Area 52 only after Coruu objectives are finished
+    .goto Netherstorm,32.0,64.0
+    .turnin 10328
+    .accept 10431
+
+step
+    >>Complete Outside Assistance objectives
+    >>If you also have Rightful Repossession (10267), complete it in the same route before returning
+
+step
+    >>Return to Area 52 after finishing Outside Assistance
     .goto Netherstorm,32.0,64.0
     .turnin 10431
     .accept 10380
