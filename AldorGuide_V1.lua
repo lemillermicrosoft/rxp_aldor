@@ -83,7 +83,7 @@ step
 
 step
     >>Fly to Area 52 and continue chain with Exarch Orelis
-    .goto Netherstorm,32.2,67.6
+    .goto Netherstorm,32.0,64.0
     .turnin 11038
     .accept 10241
 
@@ -103,8 +103,9 @@ step
 
 step
     >>Optional extra Aldor rep chain in Netherstorm (Aldor-only versions)
-    >>Complete: Naaru Technology (10243), B'naar Console Transcription (10245), Shutting Down Manaforge B'naar (10299), Shutting Down Manaforge Coruu (10321), Shutting Down Manaforge Duro (10322), Shutting Down Manaforge Ara (10323)
-    +If both chains are active, complete Shutting Down Manaforge Coruu while doing Attack on Manaforge Coruu in the same area
+    >>Chain: Naaru Technology (10243) -> B'naar Console Transcription (10245) -> Shutting Down Manaforge B'naar (10299) -> Shutting Down Manaforge Coruu (10321) -> Shutting Down Manaforge Duro (10322) -> Shutting Down Manaforge Ara (10323)
+    +While doing the Orelis chain, only pair Coruu objectives together
+    +Do NOT move on to Duro/Ara until after turning in Sunfury Briefings
     +Do not use Scryer versions of the shutdown quests
 
 step
@@ -125,6 +126,7 @@ step
     >>Complete Sunfury Briefings at Coruu
     .goto Netherstorm,47.6,54.8
     >>If you have Shutting Down Manaforge Coruu (10321), finish it here before leaving
+    >>Do NOT continue to Shutting Down Manaforge Duro (10322) yet
     .mob +Sunfury Researcher
     .mob +Sunfury Bowman
     .mob +Sunfury Geologist
@@ -137,13 +139,18 @@ step
 
 step
     >>Complete Outside Assistance objectives
-    >>If you also have Rightful Repossession (10267), complete it in the same route before returning
+    >>Finish this before resuming any optional Duro/Ara shutdown objectives
 
 step
     >>Return to Area 52 after finishing Outside Assistance
     .goto Netherstorm,32.0,64.0
     .turnin 10431
     .accept 10380
+
+step
+    >>Optional: Resume shutdown chain now at Anchorite Karja in Area 52
+    .goto Netherstorm,32.0,64.2
+    >>Turn in Coruu shutdown and continue with Duro (10322) and Ara (10323) only after Sunfury is turned in
 
 step
     >>Complete A Dark Pact
