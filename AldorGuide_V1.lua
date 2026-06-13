@@ -25,8 +25,8 @@ step
     .goto Terokkar Forest,62.8,60.0
     >>Kill Dreadfang Lurkers and Dreadfang Widows
     +Farm Dreadfang Venom Sac x8 per turn-in set
-    .mob +Dreadfang Lurker
-    .mob +Dreadfang Widow
+    .target +Dreadfang Lurker
+    .target +Dreadfang Widow
 
 step
     >>Return to Shattrath Lower City and speak with Sha'nir
@@ -53,18 +53,18 @@ step
     >>Farm Cabal mobs in Bone Wastes for Marks of Kil'jaeden
     .goto Terokkar Forest,50.6,58.2
     +Primary mobs: Cabal Skeletons, Cultists, Warlocks, Shadowcallers
-    .mob +Cabal Skeleton
-    .mob +Cabal Cultist
-    .mob +Cabal Warlock
-    .mob +Cabal Shadowcaller
+    .target +Cabal Skeleton
+    .target +Cabal Cultist
+    .target +Cabal Warlock
+    .target +Cabal Shadowcaller
 
 step
     >>Alternative farm in Nagrand
     .goto Nagrand,77.8,56.4
     +Kill Kil'sorrow mobs for additional Marks of Kil'jaeden
-    .mob +Kil'sorrow Agent
-    .mob +Kil'sorrow Spellbinder
-    .mob +Kil'sorrow Deathsworn
+    .target +Kil'sorrow Agent
+    .target +Kil'sorrow Spellbinder
+    .target +Kil'sorrow Deathsworn
 
 step
     >>Turn in Marks of Kil'jaeden to Adyen
@@ -130,9 +130,9 @@ step
     >>Complete Attack on Manaforge Coruu
     .goto Netherstorm,47.6,54.8
     >>If you have Shutting Down Manaforge Coruu (10321), complete it here before returning
-    .mob +Sunfury Researcher
-    .mob +Sunfury Bowman
-    .mob +Sunfury Geologist
+    .target +Sunfury Researcher
+    .target +Sunfury Bowman
+    .target +Sunfury Geologist
 
 step
     .isOnQuest 10321
@@ -151,9 +151,9 @@ step
     .goto Netherstorm,47.6,54.8
     >>Finish Sunfury Briefings before leaving this area
     >>Do NOT continue to Shutting Down Manaforge Duro (10322) yet
-    .mob +Sunfury Researcher
-    .mob +Sunfury Bowman
-    .mob +Sunfury Geologist
+    .target +Sunfury Researcher
+    .target +Sunfury Bowman
+    .target +Sunfury Geologist
 
 step
     >>Return to Area 52 only after Sunfury Briefings are finished
@@ -202,10 +202,9 @@ step
     .complete 10380,1 --Gan'arg Warp-Tinker slain (6)
     .complete 10380,2 --Daughter of Destiny slain (3)
     .complete 10380,3 --Mo'arg Warp-Master slain (3)
+    .target Gan'arg Warp-Tinker
     .target Daughter of Destiny
-    .mob +Gan'arg Warp-Tinker
-    .mob +Daughter of Destiny
-    .mob +Mo'arg Warp-Master
+    .target Mo'arg Warp-Master
 
 step
     .isOnQuest 10380
@@ -239,7 +238,7 @@ step
 step
     >>Kill Socrethar at Socrethar's Seat (group recommended)
     .goto Netherstorm,20.4,62.8
-    .mob Socrethar
+    .target Socrethar
 
 step
     >>Return to Ishanah in Shattrath and turn in Deathblow to the Legion
@@ -270,25 +269,25 @@ step
     >>Farm Legion Hold in Shadowmoon Valley
     .goto Shadowmoon Valley,22.0,33.0
     +Farm Mark of Sargeras and Fel Armament drops
-    .mob +Shadow Council Warlock
-    .mob +Felguard
-    .mob +Wrathguard
+    .target +Shadow Council Warlock
+    .target +Felguard
+    .target +Wrathguard
 
 step
     >>Alternative farm at Deathforge
     .goto Shadowmoon Valley,55.4,34.8
     +Farm Mark of Sargeras and Fel Armament drops
-    .mob +Shadow Council Warlock
-    .mob +Shadow Council Summoner
-    .mob +Wrathguard
+    .target +Shadow Council Warlock
+    .target +Shadow Council Summoner
+    .target +Wrathguard
 
 step
     >>Alternative farm in Netherstorm demon camps
     .goto Netherstorm,40.0,50.0
     +Farm Mark of Sargeras and Fel Armament drops
-    .mob +Void Traveler
-    .mob +Gan'arg Engineer
-    .mob +Wrathbringer
+    .target +Void Traveler
+    .target +Gan'arg Engineer
+    .target +Wrathbringer
 
 step
     >>Turn in Marks of Sargeras at Adyen
@@ -341,7 +340,7 @@ step
     .goto Shadowmoon Valley,61.2,29.2
     .target Exarch Onaala
     .turnin 10651
-    .mob Varedis
+    .target Varedis
 
 step
     >>Continue Marks of Sargeras and Fel Armaments until Revered
