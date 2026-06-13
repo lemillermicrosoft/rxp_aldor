@@ -102,19 +102,36 @@ step
     .accept 10246
 
 step
-    >>Optional extra Aldor rep chain in Netherstorm (Aldor-only versions)
-    >>Chain: Naaru Technology (10243) -> B'naar Console Transcription (10245) -> Shutting Down Manaforge B'naar (10299) -> Shutting Down Manaforge Coruu (10321) -> Shutting Down Manaforge Duro (10322) -> Shutting Down Manaforge Ara (10323)
-    +While doing the Orelis chain, only pair Coruu objectives together
-    +Do NOT move on to Duro/Ara until after turning in Sunfury Briefings
-    +Do not use Scryer versions of the shutdown quests
+    >>Optional shutdown chain support (Aldor-only)
+    +Do not use Scryer versions of Netherstorm Manaforge shutdown quests
+
+step
+    .isOnQuest 10243
+    >>Optional: Complete Naaru Technology and return to Anchorite Karja
+    .goto Netherstorm,32.0,64.2
+
+step
+    .isOnQuest 10245
+    >>Optional: Complete B'naar Console Transcription while you are at Manaforge B'naar
+    .goto Netherstorm,22.6,60.2
+
+step
+    .isOnQuest 10299
+    >>Optional: Shut down Manaforge B'naar, then return to Anchorite Karja
+    .goto Netherstorm,22.6,60.2
+    .goto Netherstorm,32.0,64.2
 
 step
     >>Complete Attack on Manaforge Coruu
     .goto Netherstorm,47.6,54.8
-    >>If you also have Shutting Down Manaforge Coruu (10321), complete it before leaving Coruu
     .mob +Sunfury Researcher
     .mob +Sunfury Bowman
     .mob +Sunfury Geologist
+
+step
+    .isOnQuest 10321
+    >>Optional: Shut down Manaforge Coruu while you are already in Coruu
+    .goto Netherstorm,47.6,54.8
 
 step
     >>Return to Area 52 after finishing Coruu objectives
@@ -125,7 +142,7 @@ step
 step
     >>Complete Sunfury Briefings at Coruu
     .goto Netherstorm,47.6,54.8
-    >>If you have Shutting Down Manaforge Coruu (10321), finish it here before leaving
+    >>Finish Coruu objectives before leaving this area
     >>Do NOT continue to Shutting Down Manaforge Duro (10322) yet
     .mob +Sunfury Researcher
     .mob +Sunfury Bowman
@@ -148,9 +165,21 @@ step
     .accept 10380
 
 step
-    >>Optional: Resume shutdown chain now at Anchorite Karja in Area 52
+    .isOnQuest 10321
+    >>Optional: Turn in Shutting Down Manaforge Coruu at Anchorite Karja
     .goto Netherstorm,32.0,64.2
-    >>Turn in Coruu shutdown and continue with Duro (10322) and Ara (10323) only after Sunfury is turned in
+
+step
+    .isOnQuest 10322
+    >>Optional: Continue shutdown chain at Manaforge Duro, then return to Anchorite Karja
+    .goto Netherstorm,59.0,66.8
+    .goto Netherstorm,32.0,64.2
+
+step
+    .isOnQuest 10323
+    >>Optional: Complete shutdown at Manaforge Ara, then return to Anchorite Karja
+    .goto Netherstorm,26.2,39.2
+    .goto Netherstorm,32.0,64.2
 
 step
     >>Complete A Dark Pact
