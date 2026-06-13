@@ -1,3 +1,8 @@
+---
+name: restedxp-guide-creation
+description: Create and maintain accurate quest guides in RestedXP-style Lua format with reliable routing, correct NPC handoffs, and low-confusion step flow.
+---
+
 # Quest Guide Authoring Skill (RestedXP Style)
 
 ## Purpose
