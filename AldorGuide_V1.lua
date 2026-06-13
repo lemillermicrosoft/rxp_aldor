@@ -195,14 +195,20 @@ step
     .target Anchorite Karja
 
 step
+    .isOnQuest 10380
     >>Complete A Dark Pact objectives at Manaforge Ara
     .goto Netherstorm,26.2,39.2
     >>Free the Daughter of Destiny and clear nearby warp mobs
+    .complete 10380,1 --Gan'arg Warp-Tinker slain (6)
+    .complete 10380,2 --Daughter of Destiny slain (3)
+    .complete 10380,3 --Mo'arg Warp-Master slain (3)
     .target Daughter of Destiny
     .mob +Gan'arg Warp-Tinker
+    .mob +Daughter of Destiny
     .mob +Mo'arg Warp-Master
 
 step
+    .isOnQuest 10380
     >>Return to Kaylaan for A Dark Pact turn-in
     .goto Netherstorm,34.8,38.2
     .target Kaylaan
