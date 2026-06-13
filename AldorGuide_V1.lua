@@ -124,6 +124,7 @@ step
 step
     >>Complete Attack on Manaforge Coruu
     .goto Netherstorm,47.6,54.8
+    >>If you have Shutting Down Manaforge Coruu (10321), complete it here before returning
     .mob +Sunfury Researcher
     .mob +Sunfury Bowman
     .mob +Sunfury Geologist
@@ -134,7 +135,7 @@ step
     .goto Netherstorm,47.6,54.8
 
 step
-    >>Return to Area 52 after finishing Coruu objectives
+    >>Return to Area 52 after Attack on Manaforge Coruu is complete
     .goto Netherstorm,32.0,64.0
     .turnin 10246
     .accept 10328
@@ -142,14 +143,14 @@ step
 step
     >>Complete Sunfury Briefings at Coruu
     .goto Netherstorm,47.6,54.8
-    >>Finish Coruu objectives before leaving this area
+    >>Finish Sunfury Briefings before leaving this area
     >>Do NOT continue to Shutting Down Manaforge Duro (10322) yet
     .mob +Sunfury Researcher
     .mob +Sunfury Bowman
     .mob +Sunfury Geologist
 
 step
-    >>Return to Area 52 only after Coruu objectives are finished
+    >>Return to Area 52 only after Sunfury Briefings are finished
     .goto Netherstorm,32.0,64.0
     .turnin 10328
     .accept 10431
@@ -159,8 +160,8 @@ step
     >>Finish this before resuming any optional Duro/Ara shutdown objectives
 
 step
-    >>Return to Area 52 after finishing Outside Assistance
-    .goto Netherstorm,32.0,64.0
+    >>Turn in Outside Assistance at Kaylaan (north Netherstorm)
+    .goto Netherstorm,34.8,38.2
     .turnin 10431
     .accept 10380
 
@@ -183,12 +184,12 @@ step
 
 step
     >>Complete A Dark Pact
-    .goto Netherstorm,32.0,64.0
+    .goto Netherstorm,34.8,38.2
     .turnin 10380
     .accept 10381
 
 step
-    >>Complete Aldor No More
+    >>Complete Aldor No More and return to Exarch Orelis
     .goto Netherstorm,32.0,64.0
     .turnin 10381
 
