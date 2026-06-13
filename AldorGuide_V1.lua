@@ -95,6 +95,10 @@ step
 step
     >>Complete Attack on Manaforge Coruu
     .goto Netherstorm,47.6,54.8
+    >>If you also have Shutting Down Manaforge Coruu (10321), complete it before leaving Coruu
+
+step
+    >>Return to Area 52 after finishing Coruu objectives
     .goto Netherstorm,32.2,67.6
     .turnin 10246
     .accept 10328
