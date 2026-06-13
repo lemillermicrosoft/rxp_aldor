@@ -29,8 +29,8 @@ step
 step
     >>Return to Shattrath Lower City and speak with Sha'nir
     .goto Shattrath City,64.4,15.6
-    .accept 10817
-    .turnin 10817
+    .accept 10017
+    .turnin 10017
     >>Repeat Strained Supplies until Neutral
 
 #section Neutral to Honored
@@ -38,14 +38,14 @@ step
 step
     >>At Aldor Rise, complete Allegiance to the Aldor if available
     .goto Shattrath City,30.8,34.6
-    .accept 9897
-    .turnin 9897
+    .accept 10551
+    .turnin 10551
     +One-time 500 Aldor rep
 
 step
     >>Accept initial Marks of Kil'jaeden quest from Adyen
     .goto Shattrath City,30.8,34.6
-    .accept 10004
+    .accept 10325
 
 step
     >>Farm Cabal mobs in Bone Wastes for Marks of Kil'jaeden
@@ -60,81 +60,82 @@ step
 step
     >>Turn in Marks of Kil'jaeden to Adyen
     .goto Shattrath City,30.8,34.6
-    .turnin 10004
-    .accept 10005
-    .turnin 10005
-    .accept 10005
+    .turnin 10325
+    .accept 10326
+    .turnin 10326
+    .accept 10326
     +Stop all Kil'jaeden turn-ins immediately at Honored
 
 step
     >>At Friendly, start the Netherstorm chain from Vindicator Aeus
     .goto Shattrath City,30.8,34.6
-    .accept 10472
+    >>Requires Friendly with the Aldor and level 67
+    .accept 11038
 
 step
     >>Fly to Area 52 and continue chain with Exarch Orelis
     .goto Netherstorm,32.2,67.6
-    .turnin 10472
-    .accept 10473
+    .turnin 11038
+    .accept 10241
 
 step
     >>Complete Distraction at Manaforge B'naar
     .goto Netherstorm,22.6,60.2
     .goto Netherstorm,32.2,67.6
-    .turnin 10473
-    .accept 10474
+    .turnin 10241
+    .accept 10313
 
 step
     >>Complete Measuring Warp Energies
     .goto Netherstorm,22.6,60.2
     .goto Netherstorm,32.2,67.6
-    .turnin 10474
-    .accept 10475
+    .turnin 10313
+    .accept 10246
 
 step
     >>Complete Attack on Manaforge Coruu
     .goto Netherstorm,47.6,54.8
     .goto Netherstorm,32.2,67.6
-    .turnin 10475
-    .accept 10476
+    .turnin 10246
+    .accept 10328
 
 step
     >>Complete Sunfury Briefings
     .goto Netherstorm,47.6,54.8
     .goto Netherstorm,32.2,67.6
-    .turnin 10476
-    .accept 10477
+    .turnin 10328
+    .accept 10431
 
 step
     >>Complete Outside Assistance
     .goto Netherstorm,32.2,67.6
-    .turnin 10477
-    .accept 10478
+    .turnin 10431
+    .accept 10380
 
 step
     >>Complete A Dark Pact
     .goto Netherstorm,32.2,67.6
-    .turnin 10478
-    .accept 10479
+    .turnin 10380
+    .accept 10381
 
 step
     >>Complete Aldor No More
     .goto Netherstorm,32.2,67.6
-    .turnin 10479
+    .turnin 10381
 
 step
     >>Return to Ishanah in Shattrath for final quests in this chain
     .goto Shattrath City,24.2,29.8
-    .accept 10480
-    .turnin 10480
-    .accept 10481
-    .turnin 10481
-    .accept 10482
+    .accept 10407
+    .turnin 10407
+    .accept 10410
+    .turnin 10410
+    .accept 10409
 
 step
     >>Kill Socrethar at Socrethar's Seat (group recommended)
     .goto Netherstorm,20.4,62.8
-    .turnin 10482
+    .turnin 10409
 
 step
     >>Finish grind to Honored with Marks of Kil'jaeden if needed
@@ -146,12 +147,12 @@ step
 step
     >>At Honored, switch to Marks of Sargeras and Fel Armaments
     .goto Shattrath City,30.8,34.6
-    .accept 10007
+    .accept 10653
 
 step
     >>Pick up Fel Armaments from Ishanah
     .goto Shattrath City,24.2,29.8
-    .accept 10010
+    .accept 10421
 
 step
     >>Farm Legion Hold in Shadowmoon Valley
@@ -171,46 +172,44 @@ step
 step
     >>Turn in Marks of Sargeras at Adyen
     .goto Shattrath City,30.8,34.6
-    .turnin 10007
-    .accept 10008
-    .turnin 10008
-    .accept 10008
+    .turnin 10653
+    .accept 10654
+    .turnin 10654
+    .accept 10654
 
 step
     >>Shortcut: turn in Marks of Sargeras at Harbinger Saronen in SMV
     .goto Shadowmoon Valley,62.4,28.6
-    .turnin 10007
-    .accept 10008
-    .turnin 10008
-    .accept 10008
+    .turnin 10653
+    .accept 10654
+    .turnin 10654
+    .accept 10654
 
 step
     >>Turn in Fel Armaments at Ishanah
     .goto Shattrath City,24.2,29.8
-    .turnin 10010
-    .accept 10011
-    .turnin 10011
-    .accept 10011
+    .turnin 10421
+    .accept 10421
 
 step
     >>Start Shadowmoon Aldor chain from Exarch Onaala (level 68)
     .goto Shadowmoon Valley,61.2,29.2
-    .accept 10553
+    .accept 10587
 
 step
     >>Complete Karabor Training Grounds
     .goto Shadowmoon Valley,58.0,43.6
     .goto Shadowmoon Valley,61.2,29.2
-    .turnin 10553
-    .accept 10554
-    .turnin 10554
-    .accept 10555
+    .turnin 10587
+    .accept 10650
+    .turnin 10650
+    .accept 10651
 
 step
     >>Kill Varedis (group recommended)
     .goto Shadowmoon Valley,58.0,43.6
     .goto Shadowmoon Valley,61.2,29.2
-    .turnin 10555
+    .turnin 10651
 
 step
     >>Continue Marks of Sargeras and Fel Armaments until Revered
