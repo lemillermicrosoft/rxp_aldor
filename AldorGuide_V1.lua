@@ -40,7 +40,7 @@ step
     .goto Shattrath City,30.8,34.6
     .accept 10551
     .turnin 10551
-    +One-time 500 Aldor rep
+    +One-time Aldor reputation boost
 
 step
     >>Accept initial Marks of Kil'jaeden quest from Adyen
@@ -91,6 +91,12 @@ step
     .goto Netherstorm,32.2,67.6
     .turnin 10313
     .accept 10246
+
+step
+    >>Optional extra Aldor rep chain in Netherstorm (Aldor-only versions)
+    >>Complete: Naaru Technology (10243), B'naar Console Transcription (10245), Shutting Down Manaforge B'naar (10299), Shutting Down Manaforge Coruu (10321), Shutting Down Manaforge Duro (10322), Shutting Down Manaforge Ara (10323)
+    +If both chains are active, complete Shutting Down Manaforge Coruu while doing Attack on Manaforge Coruu in the same area
+    +Do not use Scryer versions of the shutdown quests
 
 step
     >>Complete Attack on Manaforge Coruu
