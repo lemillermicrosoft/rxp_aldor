@@ -38,10 +38,8 @@ step
 #section Neutral to Honored
 
 step
-    >>At Aldor Rise, complete Allegiance to the Aldor if available
-    .goto Shattrath City,30.8,34.6
-    .accept 10551
-    .turnin 10551
+    >>Complete the Shattrath intro chain through Allegiance to the Aldor if you have not done it yet
+    .goto Shattrath City,54.8,44.3
     +One-time Aldor reputation boost
 
 step
@@ -158,6 +156,7 @@ step
 step
     >>Complete Outside Assistance objectives
     >>Finish this before resuming any optional Duro/Ara shutdown objectives
+    .goto Netherstorm,34.8,38.2
 
 step
     >>Turn in Outside Assistance at Kaylaan (north Netherstorm)
@@ -185,6 +184,8 @@ step
 step
     >>Complete A Dark Pact objectives at Manaforge Ara
     .goto Netherstorm,26.2,39.2
+    >>Free the Daughter of Destiny and clear nearby warp mobs
+    .target Daughter of Destiny
     .mob +Gan'arg Warp-Tinker
     .mob +Mo'arg Warp-Master
 
@@ -198,21 +199,29 @@ step
     >>Complete Aldor No More and return to Exarch Orelis
     .goto Netherstorm,32.0,64.0
     .turnin 10381
+    .accept 10407
 
 step
-    >>Return to Ishanah in Shattrath for final quests in this chain
-    .goto Shattrath City,24.2,29.8
-    .accept 10407
+    >>Turn in Socrethar's Shadow to Anchorite Karja in Area 52
+    .goto Netherstorm,32.0,64.2
     .turnin 10407
     .accept 10410
+
+step
+    >>Return to Ishanah in Shattrath for Ishanah's Help
+    .goto Shattrath City,24.2,29.8
     .turnin 10410
     .accept 10409
 
 step
     >>Kill Socrethar at Socrethar's Seat (group recommended)
     .goto Netherstorm,20.4,62.8
-    .turnin 10409
     .mob Socrethar
+
+step
+    >>Return to Ishanah in Shattrath and turn in Deathblow to the Legion
+    .goto Shattrath City,24.2,29.8
+    .turnin 10409
 
 step
     >>Finish grind to Honored with Marks of Kil'jaeden if needed
@@ -287,7 +296,9 @@ step
     .goto Shadowmoon Valley,58.0,43.6
     .goto Shadowmoon Valley,61.2,29.2
     .turnin 10587
+    .goto Shadowmoon Valley,27.4,43.0
     .accept 10650
+    .goto Shadowmoon Valley,61.2,29.2
     .turnin 10650
     .accept 10651
 
