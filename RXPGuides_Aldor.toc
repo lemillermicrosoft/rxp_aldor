@@ -2,7 +2,7 @@
 ## Title: RXPGuides - Deehoc Aldor Guide
 ## Notes: Aldor Rep guide
 ## Author: Deehoc
-## Version: 1.0
+## Version: 1.0.1
 ## IconTexture: Interface\AddOns\RXPGuides_Aldor\Media\icon.png
 
 ## Dependencies: RXPGuides
