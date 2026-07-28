@@ -1,4 +1,4 @@
-## Interface: 20505
+﻿## Interface: 20506
 ## Title: RXPGuides - Deehoc Aldor Guide
 ## Notes: Aldor Rep guide
 ## Author: Deehoc
@@ -9,3 +9,5 @@
 
 AldorGuide_V0.lua
 AldorGuide_V1.lua
+
+
